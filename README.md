@@ -10,6 +10,14 @@
 
 A one-page A4 resume for investment banking analysts, corporate finance and M&A graduates in the United Kingdom. It follows the UK CV order (profile, experience, education, qualifications) and adds a ruled Selected transactions table with deal type, size band and role. Ink black with a small marigold marker and a classic serif for headings, no photo, no date of birth, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for investment banking analysts, corporate finance and M&A graduates in the United Kingdom.
+
+## Keywords
+
+Syndicate resume template, Syndicate resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
